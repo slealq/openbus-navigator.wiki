@@ -1,0 +1,1 @@
+Puedes encontrar nuestra propuesta completa en [GitHub](https://github.com/slealq/openbus-navigator/blob/master/Informe%20OpenBus.pdf)
