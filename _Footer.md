@@ -1,1 +1,2 @@
 Puedes encontrar nuestra propuesta completa en [GitHub](https://github.com/slealq/openbus-navigator/blob/master/Informe%20OpenBus.pdf)
+y nuestro codigo con las indicaciones necesarias en [Código GitHub](https://github.com/slealq/openbus-navigator)
